@@ -1,0 +1,16 @@
+{
+  "name": "task3-ecommerce",
+  "version": "1.0.0",
+  "description": "E-Commerce Web Application with Admin/User roles, product management, and order tracking",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-session": "^1.18.1",
+    "mongoose": "^8.8.2"
+  }
+}
